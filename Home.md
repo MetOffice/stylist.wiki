@@ -22,6 +22,10 @@ Some UML class diagrams have been prepared which may be found in the
 
 Potential ideas. They may not all be good ideas.
 
+Data driver (file based) style definition rather than code based.
+
+Data driver (file based) extension mapping.
+
 List possible languages and preprocessors from the command line to help build up extension map arguments. Also list existing extension maps.
 
 PEP8 tool which makes use of pycodestyle, thus allowing Python to be handled as well. What to do about files which don't have an extension?
