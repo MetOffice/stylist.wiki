@@ -1,4 +1,4 @@
-## Design
+## Motivation
 
 In the past we have used text based tools and there's a surprising amount you
 can do with regular expressions. However once context becomes important they
@@ -12,11 +12,15 @@ we might aspire to correct the problem.
 For instance the current check for missing `implicit none` statements might,
 in the future, insert them where they are missing.
 
+## Design
+
 Some UML class diagrams have been prepared which may be found in the
 `documentation` directory. These make use of the
 [PlantUML](https://plantuml.com) tool to render.
 
 ## Usage as a library
+
+At the moment `stylist` is a command-line tool but it might be useful for it to be used as as a library by, for instance, IDEs. 
 
 ## Ideas
 
