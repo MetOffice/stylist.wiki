@@ -18,10 +18,6 @@ Some UML class diagrams have been prepared which may be found in the
 `documentation` directory. These make use of the
 [PlantUML](https://plantuml.com) tool to render.
 
-## Usage as a library
-
-At the moment `stylist` is a command-line tool but it might be useful for it to be used as as a library by, for instance, IDEs. 
-
 ## Ideas
 
 Potential ideas. They may not all be good ideas.
