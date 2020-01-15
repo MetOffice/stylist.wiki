@@ -4,6 +4,24 @@ A rule is a single check which may be made against a piece of source code. e.g. 
 
 A style, on the other hand, is a set of rules of interest to a particular group of developers. For instance the LFRic style includes the "missing implicit" rule and the "trailing white space rule."
 
+## Rules
+
+The abstract base of all rules is `Rule` found in `rule.py`. Classes derived directly from this implement an `examine(...)` method which is passed a `SourceText` object. This allows the source to be treated as a plain text file.
+
+Rules relating to Fortran source may be found in the `fortran.py` module. An abstract `FortranRule` is provided which requires an `examine_fortran(...)` method which is passed a `FortranSource` object. Thus the rule may examine the Fortran parse tree.
+
+### Writing a New Text Rule
+
+Just sub-class `Rule` and implement the `examine` method. Use the `get_text()` method on the passed source object to obtain the text of the source file.
+
+The "trailing white space" rule gives an example of using RegEx on the source text. Meanwhile the "Fortran characterset" rule shows a more elaborate text rule which implements a state-machine to test validity.
+
+### Writing a Fortran Rule
+
+An abstract `FortranRule` is provided, any new rule should inherit from this and implement the `examine_fortran` method. Use the `get_tree()` method to obtain an fparser2 parse tree.
+
+The `FortranSource` class also provides some methods for traversing the parse tree. It is expected that this functionality will eventually become available through fparser2 and so will be removed from stylist.
+
 ## Styles
 
 Styles are defined in `stylist/style.py` and derive from the abstract `Style` class. They tend to contain only a constructor which defines a list of rules and passes it up to their parent.
