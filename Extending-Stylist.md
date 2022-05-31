@@ -22,6 +22,11 @@ An abstract `FortranRule` is provided, any new rule should inherit from this and
 
 The `FortranSource` class also provides some methods for traversing the parse tree. It is expected that this functionality will eventually become available through fparser2 and so will be removed from stylist.
 
+### Documenting the Rule
+
+Don't forget to add your new rule to the user documentation. This is a slightly clunky process involving adding some
+boilerplate to `documentation/source/user-manual/rule-list.rst`.
+
 ## Styles
 
 Styles are defined in `stylist/style.py` and derive from the abstract `Style` class. They tend to contain only a constructor which defines a list of rules and passes it up to their parent.
