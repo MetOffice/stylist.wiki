@@ -8,12 +8,12 @@ as experience is gained.
 ## Branch and Merge Process
 
 We follow the same basic process as most projects on GitHub. The developer takes
-a clone of this canonical repository into their own developer collection. They
-will then clone this to their development platform where they will prepare changes.
+a clone (or fork) of this canonical repository into their own developer collection. They
+will then clone (or fork) this to their development platform where they will prepare changes.
 
 Once they are happy with their local changes they will push these to their GitHub
 repository. From here GitHub will offer them the opportunity to "raise a pull request."
-This request will then appear here.
+That request will then appear here.
 
 ## Review Process
 
