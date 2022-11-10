@@ -1,10 +1,29 @@
 # Making a Release
 
- * Create branch
+Some notes on process for making releases
+
+## Feature Release
+
+This covers major and minor version number bumps.
+
+ * Create a release branch
+ * Create development branch from it
+
+## Bug fix release
+
+This covers patch version number bumps only.
+
+ * Create development branch from appropriate release branch
+
+## Make the Release
+
  * Update `source/stylist/__init__.py` with release version number
  * Update `README.md`
- * Create and close change request
+ * Create and merge change request
  * Tag release
+
+## Distribute Release
+
  * Create source package `python3 setup.py sdist`
  * Create "wheel" package `python3 setup.py bdist_wheel`
  * Upload to PyPI `python3 -m twine dist/*`
