@@ -19,13 +19,13 @@ This covers patch version number bumps only.
 
  * Update `source/stylist/__init__.py` with release version number
  * Update `README.md`
+ * Create packages ``python3 setup.py sdist bdist_wheel`
+ * Check package creation `python3 -m twine check dist/*`
  * Create and merge change request
  * Tag release
 
 ## Distribute Release
 
- * Create source package `python3 setup.py sdist`
- * Create "wheel" package `python3 setup.py bdist_wheel`
  * Upload to PyPI `python3 -m twine dist/*`
  * Update `source/stylist/__init__.py` with development version number
 
