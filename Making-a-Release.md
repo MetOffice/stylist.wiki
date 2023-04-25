@@ -19,7 +19,7 @@ This covers patch version number bumps only.
 
  * Update `source/stylist/__init__.py` with release version number
  * Update `README.md`
- * Create packages ``python3 setup.py sdist bdist_wheel`
+ * Create packages ``python3 -m build . --sdist --wheel`
  * Check package creation `python3 -m twine check dist/*`
  * Create and merge change request
  * Tag release
