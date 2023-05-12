@@ -24,6 +24,8 @@ This covers patch version number bumps only.
  * Create and merge change request
  * Tag release
 
+Documentation for the release will be generated automatically but you will have to edit `index.html` by hand.
+
 ## Distribute Release
 
  * Upload to PyPI `python3 -m twine dist/*`
