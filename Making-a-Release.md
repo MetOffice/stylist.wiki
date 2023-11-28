@@ -28,7 +28,7 @@ Documentation for the release will be generated automatically but you will have 
 
 ## Distribute Release
 
- * Upload to PyPI `python3 -m twine dist/*`
+ * Upload to PyPI `python3 -m twine upload dist/*`
  * Update `source/stylist/__init__.py` with development version number
 
 CondaForge will detect the package has changed on PyPI and automatically create a patch.
